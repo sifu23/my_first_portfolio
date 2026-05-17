@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sif Portfolio</title>
+    <link href="bootstrap-5.0.2-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav">
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <span class="text-primary">Sif</span> Portfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"> <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item"> <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+     <!-- Hero Section -->
+    <section id="home" class="hero-section py-5 mt-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Hi, I'm <span class="text-primary "> Sifan Birhanu </span></h1>
+                    <p class="lead mb-4">I'm a 3rd year Computer Science student at Dire Dawa University</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#projects" class="btn btn-primary btn-lg px-4">View My Work</a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg px-4">Contact Me</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="profile-img-container mx-auto">
+                        <img src="images/photo_2025-12-04_12-27-31.jpg"  alt="Sifan" class="profile-img img-fluid rounded-circle shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+    <div class="container py-5">
+        <h2 class="section-title fw-bold mb-5 text-center">About Me</h2>
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <div class="card shadow-lg">
+                    <div class="card-body p-5">
+                        <div class="row align-items-center">
+                            <div class="col-lg-8">
+                                <p class="card-text mb-4">I am a passionate and dedicated 3rd-year Computer Science student at Dire Dawa University, Ethiopia, with a strong interest in web development, software engineering, and emerging technologies. My academic journey has equipped me with a solid foundation in programming, algorithms, and system design while fostering problem-solving skills that I apply to real-world challenges.</p>
+                                <p class="card-text mb-4">Currently, I specialize in front-end development with HTML5, CSS3, Bootstrap, and JavaScript, and I'm expanding my expertise in back-end technologies including Node.js and Python. I'm committed to writing clean, efficient code and following industry best practices to create scalable solutions.</p>
+                                <div class="row mt-4">
+                                    <div class="col-md-6">
+                                        <h5 class="fw-bold mb-3 text-primary">Technical Skills</h5>
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Responsive Web Design</li>
+                                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Front-End Development</li>
+                                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Bootsrap & jQuery</li>
+                                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Back-End Development</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="fw-bold mb-3 text-primary">Academic Focus</h5>
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Data Structures & Algorithms</li>
+                                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Database Management</li>
+                                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Web Technologies</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 text-center mt-4 mt-lg-0">
+                                <div class="position-relative">
+                                    <div class="rounded-circle overflow-hidden border-4 border-primary border-gradient p-2 d-inline-block"> <img src="images/photo_2025-12-04_12-27-31.jpg" 
+                                             alt="Student Profile" class="img-fluid rounded-circle" style="width: 200px; height: 200px; object-fit: cover;">
+                                    </div>
+                                    <div class="mt-3">
+                                        <h4 class="fw-bold">Computer Science Student</h4>
+                                        <p class="text-light">Year 3 | Dire Dawa University</p>
+                                    </div>
+                                </div>
+                            </div>
+                         </div>
+                    </div>
+              </div>
+</section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container py-5">
+            <h2 class="section-title fw-bold mb-5">My Skills</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="skill-item text-center p-4 shadow-sm rounded-3">
+                        <div class="skill-icon mb-3"><i class="bi bi-bootstrap-fill text-primary" style="font-size: 3rem;"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Bootstrap Development</h4>
+                        <p class="text-muted">Creating responsive, mobile-first websites using Bootstrap framework with custom components and layouts.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-primary" style="width: 95%">90%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-item text-center p-4 shadow-sm rounded-3">
+                        <div class="skill-icon mb-3"> <i class="bi bi-filetype-js text-warning" style="font-size: 3rem;"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">JavaScript & jQuery</h4>
+                        <p class="text-muted">Knowledge of JavaScript and jQuery for creating interactive and dynamic web applications.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-warning" style="width: 90%">80%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-item text-center p-4 shadow-sm rounded-3">
+                        <div class="skill-icon mb-3"> <i class="bi bi-code-slash text-success" style="font-size: 3rem;"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Frontend Development</h4>
+                        <p class="text-muted">Proficient in HTML5, CSS3, and modern frontend frameworks to create visually appealing user interfaces.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-success" style="width: 92%">95%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<section id="projects" class="py-5 bg-light">
+    <div class="container py-5">
+        <h2 class="section-title fw-bold mb-5">My Projects</h2>
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="d-flex justify-content-center flex-wrap">
+                    <button class="btn btn-outline-primary mx-2 mb-2 filter-btn active" data-filter="all">All Projects</button>
+                    <button class="btn btn-outline-primary mx-2 mb-2 filter-btn" data-filter="bootstrap">Front-end </button>
+                    <button class="btn btn-outline-primary mx-2 mb-2 filter-btn" data-filter="javascript">JavaFx</button>
+                    <button class="btn btn-outline-primary mx-2 mb-2 filter-btn" data-filter="webapp">Web Apps</button>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4" id="projects-container">
+            <div class="col-lg-4 col-md-6 project-item" data-category="bootstrap">
+                <div class="card project-card h-100 border-0 shadow-sm">
+                    <img src="images/e-commerce.jpeg" class="card-img-top project-img" alt="E-commerce Website">
+                    <div class="card-body p-4">
+                       <div class="project-tags mb-3">
+                            <span class="badge bg-primary">Bootstrap</span>
+                            <span class="badge bg-secondary">HTML/CSS</span>
+                            <span class="badge bg-info">jQuery</span>
+                        </div>
+                       <h5 class="card-title fw-bold">E-commerce Website</h5>
+                        <p class="card-text text-muted">A fully responsive e-commerce platform built with Bootstrap 5, featuring product catalog, shopping cart, and checkout process.</p>
+
+                        <div class="d-flex justify-content-between align-items-center mt-4">
+                            <a href="downloads" download class="btn btn-primary btn-sm">Download</a>
+                            <a href="#" class="btn btn-outline-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+<div class="col-lg-4 col-md-6 project-item" data-category="javascript">
+    <div class="card project-card h-100 border-0 shadow-sm">
+        <img src="images/music player app.webp" class="card-img-top project-img" alt="JavaFX Music Player App">
+        <div class="card-body p-4">
+
+            <div class="project-tags mb-3">
+                <span class="badge bg-dark">JavaFX</span>
+                <span class="badge bg-secondary">Java</span>
+            </div>
+            <h5 class="card-title fw-bold">Music Player App</h5>
+            <p class="card-text text-muted">
+                A desktop-based Music Player application built using JavaFX. 
+                Features include playlist management, audio controls (play, pause, next, previous), 
+                and a clean modern UI.
+            </p>
+             <div class="d-flex justify-content-between align-items-center mt-4">
+                <a href="downloads/MusicPlayerApp.java" download class="btn btn-primary btn-sm">Download</a>
+                <a href="#" class="btn btn-outline-primary btn-sm">View Details</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+            <div class="col-lg-4 col-md-6 project-item" data-category="webapp">
+                <div class="card project-card h-100 border-0 shadow-sm">
+                    <img src="images/project mgt tool.webp" class="card-img-top project-img" alt="Project Management Tool">
+                    <div class="card-body p-4">
+
+                        <div class="project-tags mb-3">
+                            <span class="badge bg-primary">Bootstrap</span>
+                            <span class="badge bg-warning">JavaScript</span>
+                            <span class="badge bg-danger">JQuery</span>
+                        </div>
+
+                        <h5 class="card-title fw-bold">Project Management Tool</h5>
+                        <p class="card-text text-muted">A collaborative project management application with task assignment, progress tracking, and real-time team communication.</p>
+
+                        <div class="d-flex justify-content-between align-items-center mt-4">
+                            <a href="downloads/projectmanagement.zip" download class="btn btn-primary btn-sm">Download</a>
+                            <a href="#" class="btn btn-outline-primary btn-sm">View Details</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div> 
+    </div>
+</section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container py-5">
+            <h2 class="section-title fw-bold mb-5">Get In Touch</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body p-4 p-md-5">
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="name" class="form-label">Your Name</label>
+                                        <input type="text" class="form-control" id="name" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="d-grid"> <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="row mt-5 text-center">
+                        <div class="col-md-4 mb-4">
+                            <div class="contact-info p-3">
+                                <i class="bi bi-geo-alt-fill text-primary fs-3 mb-3"></i>
+                                <h5 class="fw-bold">Location</h5>
+                                <p class="text-muted mb-0">Dire Dawa, Ethiopia</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="contact-info p-3">
+                                <i class="bi bi-envelope-fill text-primary fs-3 mb-3"></i>
+                                <h5 class="fw-bold">Email</h5>
+                                <p class="text-muted mb-0">sifanbirhanu66@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="contact-info p-3">
+                                <i class="bi bi-phone-fill text-primary fs-3 mb-3"></i>
+                                <h5 class="fw-bold">Phone</h5>
+                                <p class="text-muted mb-0">+251964316120</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-light mb-0">© 2025 Sifan Birhanu.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.0.2-dist/js/bootstrap.bundle.js"></script>
+    <script src="jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
